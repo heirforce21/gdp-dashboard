@@ -1,0 +1,11 @@
+username,posted_at,ticker,sentiment,tweet
+elonmusk,2024-01-15 14:30:00,TSLA,bullish,Tesla production ramping nicely
+jimcramer,2024-02-01 09:45:00,NVDA,bullish,NVDA to the moon
+chamath,2024-03-10 11:00:00,AAPL,bearish,Apple growth slowing
+elonmusk,2024-04-05 16:20:00,TSLA,bullish,Cybertruck demand strong
+jimcramer,2024-05-12 10:15:00,META,bullish,Meta ads business crushing it
+chamath,2024-06-20 13:00:00,NVDA,bullish,AI trade still has legs
+elonmusk,2024-07-08 15:30:00,X,neutral,Working on xAI
+jimcramer,2024-08-15 09:30:00,AMD,bullish,AMD undervalued
+chamath,2024-09-22 14:45:00,GOOGL,bullish,Google AI catching up
+jimcramer,2024-10-30 10:00:00,TSLA,bearish,Tesla looking toppy
