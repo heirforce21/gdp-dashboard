@@ -1,2 +1,5 @@
 streamlit
-pandas
+anthropic
+requests
+beautifulsoup4
+Pillow
