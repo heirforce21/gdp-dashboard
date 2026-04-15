@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="ACME Plumbing — licensed, insured, 24/7 emergency plumbing services for homes and businesses. Fast response, upfront pricing, satisfaction guaranteed."
+  />
+  <title>ACME Plumbing | Licensed Plumbers — 24/7 Emergency Service</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top emergency bar -->
+  <div class="top-bar" role="region" aria-label="Emergency contact">
+    <div class="container top-bar__inner">
+      <span class="top-bar__text">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        24/7 Emergency Plumbing — We answer on the first ring
+      </span>
+      <a class="top-bar__phone" href="tel:+15551234567">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+          <path
+            fill="currentColor"
+            d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.56.57 1 1 0 011 1V20a1 1 0 01-1 1A18 18 0 013 5a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.56 1 1 0 01-.24 1.02l-2.2 2.21z"
+          />
+        </svg>
+        (555) 123-4567
+      </a>
+    </div>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#home" class="brand" aria-label="ACME Plumbing home">
+        <span class="brand__logo" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32">
+            <path
+              fill="currentColor"
+              d="M22 2h6v6h-6V6h-4v4h4a4 4 0 014 4v4h2v4h-2v6h-6v-6h-4v6h-6v-6a4 4 0 01-4-4v-4H0v-4h6V6h4V2h4v8h4V6h4z"
+            />
+          </svg>
+        </span>
+        <span class="brand__name">
+          ACME <span class="brand__accent">Plumbing</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button
+          class="nav__toggle"
+          aria-expanded="false"
+          aria-controls="primary-menu"
+        >
+          <span class="sr-only">Toggle menu</span>
+          <span class="nav__bars" aria-hidden="true"></span>
+        </button>
+        <ul id="primary-menu" class="nav__list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#area">Service Area</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact" class="nav__cta">Get a Quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">Licensed · Bonded · Insured</p>
+          <h1 class="hero__title">
+            Fast, reliable plumbing <span>when you need it most.</span>
+          </h1>
+          <p class="hero__subtitle">
+            From dripping faucets to burst pipes, our local plumbers arrive on
+            time, diagnose quickly, and fix it right the first time — with
+            upfront pricing and a 100% satisfaction guarantee.
+          </p>
+          <div class="hero__actions">
+            <a href="tel:+15551234567" class="btn btn--primary btn--lg">
+              Call Now: (555) 123-4567
+            </a>
+            <a href="#contact" class="btn btn--ghost btn--lg">
+              Request a Free Quote
+            </a>
+          </div>
+          <ul class="hero__badges" aria-label="Service highlights">
+            <li>★★★★★ 500+ 5-star reviews</li>
+            <li>Same-day service</li>
+            <li>No overtime fees</li>
+          </ul>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__card">
+            <div class="hero__card-header">
+              <span class="hero__card-dot"></span>
+              <span>Dispatch Live</span>
+            </div>
+            <div class="hero__card-row">
+              <span>🚐 Tech en route</span><span>12 min</span>
+            </div>
+            <div class="hero__card-row">
+              <span>🛠 Job type</span><span>Leak repair</span>
+            </div>
+            <div class="hero__card-row">
+              <span>💬 Confirmed</span><span>Today 2:30 PM</span>
+            </div>
+            <div class="hero__card-row hero__card-row--accent">
+              <span>Upfront estimate</span><span>$0 dispatch fee</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust strip -->
+    <section class="trust" aria-label="Trust indicators">
+      <div class="container trust__inner">
+        <div class="trust__item"><strong>25+ yrs</strong><span>Local experience</span></div>
+        <div class="trust__item"><strong>24/7</strong><span>Emergency service</span></div>
+        <div class="trust__item"><strong>$0</strong><span>Dispatch fees</span></div>
+        <div class="trust__item"><strong>100%</strong><span>Satisfaction guarantee</span></div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow">What we do</p>
+          <h2>Plumbing services for homes &amp; businesses</h2>
+          <p class="section__lede">
+            Whether it's a late-night emergency or a planned remodel, our
+            certified plumbers have you covered with transparent pricing and
+            workmanship warranties.
+          </p>
+        </header>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">🚿</div>
+            <h3>Drain Cleaning</h3>
+            <p>
+              Hydro-jetting, snaking, and camera inspections to clear stubborn
+              clogs and keep your drains flowing.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">🔥</div>
+            <h3>Water Heaters</h3>
+            <p>
+              Tank and tankless repair, maintenance, and same-day
+              installations from top brands.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">💧</div>
+            <h3>Leak Detection &amp; Repair</h3>
+            <p>
+              Find hidden leaks with non-invasive tools and fix them fast
+              before they damage your home.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">🚽</div>
+            <h3>Toilets &amp; Fixtures</h3>
+            <p>
+              Running toilets, faucet replacements, and full bathroom fixture
+              upgrades done right.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">🧰</div>
+            <h3>Repiping &amp; Sewer</h3>
+            <p>
+              Whole-home repiping and trenchless sewer line repair using
+              modern, long-lasting materials.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">🏢</div>
+            <h3>Commercial Plumbing</h3>
+            <p>
+              Restaurants, offices, and multi-family properties — preventative
+              maintenance and scheduled service plans.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Why choose us -->
+    <section id="about" class="section section--alt">
+      <div class="container about">
+        <div class="about__content">
+          <p class="eyebrow">Why choose us</p>
+          <h2>Neighborhood plumbers you can actually trust</h2>
+          <p>
+            ACME Plumbing has been family-owned and operated since 1999. Our
+            licensed technicians treat every home like their own — arriving in
+            clean uniforms, wearing shoe covers, and leaving the job site
+            spotless.
+          </p>
+          <ul class="feature-list">
+            <li>
+              <span class="feature-list__check" aria-hidden="true">✓</span>
+              Upfront, flat-rate pricing — no surprises
+            </li>
+            <li>
+              <span class="feature-list__check" aria-hidden="true">✓</span>
+              Licensed, bonded &amp; fully insured
+            </li>
+            <li>
+              <span class="feature-list__check" aria-hidden="true">✓</span>
+              Background-checked, drug-tested technicians
+            </li>
+            <li>
+              <span class="feature-list__check" aria-hidden="true">✓</span>
+              Workmanship &amp; parts warranty on every job
+            </li>
+            <li>
+              <span class="feature-list__check" aria-hidden="true">✓</span>
+              Same-day and 24/7 emergency availability
+            </li>
+          </ul>
+        </div>
+        <aside class="about__callout" aria-label="Guarantee">
+          <div class="about__badge" aria-hidden="true">★</div>
+          <h3>The ACME Promise</h3>
+          <p>
+            If you're not 100% satisfied with our work, we'll come back and
+            make it right — or your money back. Simple as that.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow">What customers say</p>
+          <h2>4.9 / 5 stars across 500+ reviews</h2>
+        </header>
+
+        <div class="reviews-grid">
+          <blockquote class="review">
+            <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>
+              "Called at 10pm with a burst pipe. A tech was at my door in 20
+              minutes and had it fixed before midnight. Lifesavers."
+            </p>
+            <footer>— Jamie R., Homeowner</footer>
+          </blockquote>
+
+          <blockquote class="review">
+            <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>
+              "Fair pricing, clean work, and they explained every step. I
+              won't use anyone else for my rental properties."
+            </p>
+            <footer>— Priya S., Landlord</footer>
+          </blockquote>
+
+          <blockquote class="review">
+            <div class="review__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>
+              "Replaced our water heater same-day with a better unit than we
+              expected. Professional from call to cleanup."
+            </p>
+            <footer>— Marcus D., Homeowner</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service area -->
+    <section id="area" class="section section--alt">
+      <div class="container service-area">
+        <div class="service-area__content">
+          <p class="eyebrow">Service area</p>
+          <h2>Proudly serving the greater metro area</h2>
+          <p>
+            Our trucks are stocked and ready to roll in every neighborhood we
+            cover. Don't see your area? Give us a call — we often travel
+            further for loyal customers.
+          </p>
+          <ul class="city-list" aria-label="Cities served">
+            <li>Downtown</li>
+            <li>Northside</li>
+            <li>Westlake</li>
+            <li>Oakridge</li>
+            <li>Riverton</li>
+            <li>Pine Hills</li>
+            <li>Maple Grove</li>
+            <li>Cedar Park</li>
+            <li>Brookfield</li>
+            <li>Eastwood</li>
+          </ul>
+        </div>
+        <div class="service-area__map" aria-hidden="true">
+          <svg viewBox="0 0 400 300" role="img" aria-label="Service area map illustration">
+            <defs>
+              <radialGradient id="g" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f59e0b" stop-opacity=".35" />
+                <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <rect width="400" height="300" fill="#0b2a4a" rx="16" />
+            <g stroke="#1b3d66" stroke-width="1">
+              <path d="M0 60 L400 40" fill="none" />
+              <path d="M0 120 L400 100" fill="none" />
+              <path d="M0 180 L400 160" fill="none" />
+              <path d="M0 240 L400 220" fill="none" />
+              <path d="M80 0 L100 300" fill="none" />
+              <path d="M180 0 L200 300" fill="none" />
+              <path d="M280 0 L300 300" fill="none" />
+            </g>
+            <circle cx="200" cy="150" r="120" fill="url(#g)" />
+            <circle cx="200" cy="150" r="8" fill="#f59e0b" />
+            <circle cx="200" cy="150" r="16" fill="none" stroke="#f59e0b" stroke-opacity=".6" />
+            <circle cx="120" cy="90" r="4" fill="#60a5fa" />
+            <circle cx="290" cy="110" r="4" fill="#60a5fa" />
+            <circle cx="100" cy="210" r="4" fill="#60a5fa" />
+            <circle cx="300" cy="220" r="4" fill="#60a5fa" />
+            <circle cx="230" cy="70" r="4" fill="#60a5fa" />
+            <circle cx="160" cy="230" r="4" fill="#60a5fa" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <header class="section__header">
+          <p class="eyebrow">Transparent pricing</p>
+          <h2>Upfront rates, no surprises</h2>
+          <p class="section__lede">
+            We quote every job before we start. Pick the plan that fits — or
+            book a one-time service.
+          </p>
+        </header>
+
+        <div class="pricing-grid">
+          <article class="plan">
+            <h3>Standard Visit</h3>
+            <p class="plan__price">$89<span>/diagnostic</span></p>
+            <ul>
+              <li>On-time arrival window</li>
+              <li>Full system diagnostic</li>
+              <li>Written flat-rate quote</li>
+              <li>Credited toward repair</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost">Book a visit</a>
+          </article>
+
+          <article class="plan plan--featured">
+            <span class="plan__tag">Most popular</span>
+            <h3>Care Club</h3>
+            <p class="plan__price">$19<span>/month</span></p>
+            <ul>
+              <li>Annual plumbing inspection</li>
+              <li>Priority 24/7 dispatch</li>
+              <li>15% off all repairs</li>
+              <li>No overtime fees, ever</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary">Join Care Club</a>
+          </article>
+
+          <article class="plan">
+            <h3>Emergency</h3>
+            <p class="plan__price">$0<span>/dispatch</span></p>
+            <ul>
+              <li>24/7/365 availability</li>
+              <li>Live dispatcher — no bots</li>
+              <li>Upfront pricing before work</li>
+              <li>90-day workmanship warranty</li>
+            </ul>
+            <a href="tel:+15551234567" class="btn btn--ghost">Call Now</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section section--alt">
+      <div class="container faq">
+        <header class="section__header">
+          <p class="eyebrow">FAQ</p>
+          <h2>Frequently asked questions</h2>
+        </header>
+
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary>Are you really available 24/7?</summary>
+            <p>
+              Yes — a live dispatcher answers every call, every day of the
+              year. Most emergency jobs are on-site within 60 minutes.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary>Do you charge extra for nights or weekends?</summary>
+            <p>
+              No overtime fees. Care Club members also receive a 15% discount
+              on all after-hours work.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary>Do you offer warranties?</summary>
+            <p>
+              Every repair includes a 90-day workmanship warranty, and most
+              parts are covered by a 1-year manufacturer warranty.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary>Are your plumbers licensed and insured?</summary>
+            <p>
+              Yes. All technicians are state-licensed, bonded, and carry full
+              liability insurance. Certificates available on request.
+            </p>
+          </details>
+          <details class="faq__item">
+            <summary>How do I get a quote?</summary>
+            <p>
+              Call us or submit the form below. For most jobs we can give you
+              a ballpark estimate over the phone, with a firm flat-rate quote
+              once we've seen the issue.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container contact">
+        <div class="contact__content">
+          <p class="eyebrow">Contact</p>
+          <h2>Get a free, no-obligation quote</h2>
+          <p>
+            Tell us what's going on and we'll reach out within the hour during
+            business hours — or right away for emergencies.
+          </p>
+
+          <ul class="contact__meta">
+            <li>
+              <strong>Phone</strong>
+              <a href="tel:+15551234567">(555) 123-4567</a>
+            </li>
+            <li>
+              <strong>Email</strong>
+              <a href="mailto:hello@acmeplumbing.example">hello@acmeplumbing.example</a>
+            </li>
+            <li>
+              <strong>Address</strong>
+              <span>123 Main St, Suite 4, Your City, ST 00000</span>
+            </li>
+            <li>
+              <strong>Hours</strong>
+              <span>Mon–Sat 7am–7pm · 24/7 emergency line</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form" novalidate>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" required autocomplete="name" />
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" required autocomplete="tel" />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="service">What do you need help with?</label>
+            <select id="service" name="service">
+              <option value="">Select a service…</option>
+              <option>Emergency repair</option>
+              <option>Drain cleaning</option>
+              <option>Water heater</option>
+              <option>Leak detection</option>
+              <option>Remodel / install</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Describe the issue</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg">Send request</button>
+          <p class="contact__form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <span class="brand brand--footer">
+          <span class="brand__logo" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="24" height="24">
+              <path
+                fill="currentColor"
+                d="M22 2h6v6h-6V6h-4v4h4a4 4 0 014 4v4h2v4h-2v6h-6v-6h-4v6h-6v-6a4 4 0 01-4-4v-4H0v-4h6V6h4V2h4v8h4V6h4z"
+              />
+            </svg>
+          </span>
+          <span class="brand__name">
+            ACME <span class="brand__accent">Plumbing</span>
+          </span>
+        </span>
+        <p class="site-footer__tagline">
+          Licensed · Bonded · Insured · Lic #00000000
+        </p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="site-footer__links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#area">Service Area</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="site-footer__copy">
+        &copy; <span id="year"></span> ACME Plumbing. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
